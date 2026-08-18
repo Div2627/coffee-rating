@@ -2,7 +2,7 @@
 
 > An interactive full-stack voting application where users can rate coffee blends and see live leaderboard updates.
 
-🌐 **Live Demo:** YOUR_LIVE_URL
+🌐 **Live Demo:** https://coffee-rating-9ms0.onrender.com/
 
 ## ✨ Features
 
