@@ -1,0 +1,149 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f1117;
+    color: #f5f5f5;
+    min-height: 100vh;
+    padding-bottom: 50px;
+}
+
+header {
+    text-align: center;
+    padding: 50px 20px 30px;
+}
+
+header h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #9ca3af;
+    font-size: 17px;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+section {
+    margin-bottom: 50px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.coffee-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.coffee-card {
+    background: #181c25;
+    border: 1px solid #292f3a;
+    border-radius: 16px;
+    padding: 25px;
+    text-align: center;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.coffee-card:hover {
+    transform: translateY(-5px);
+    border-color: #7c3aed;
+}
+
+.coffee-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.coffee-card h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.coffee-card p {
+    color: #9ca3af;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.votes {
+    color: #c4b5fd;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.vote-button {
+    border: none;
+    background: #7c3aed;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.vote-button:hover {
+    background: #6d28d9;
+}
+
+.leaderboard-section {
+    background: #181c25;
+    border: 1px solid #292f3a;
+    border-radius: 16px;
+    padding: 30px;
+}
+
+.leaderboard-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #292f3a;
+}
+
+.leaderboard-item:last-child {
+    border-bottom: none;
+}
+
+.rank {
+    font-weight: bold;
+    color: #c4b5fd;
+}
+
+.leaderboard-name {
+    flex: 1;
+    margin-left: 15px;
+}
+
+.leaderboard-votes {
+    font-weight: bold;
+}
+
+@media (max-width: 800px) {
+    .coffee-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .coffee-grid {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Espresso",
+    "description": "Strong, rich and bold coffee with a smooth finish.",
+    "votes": 13
+  },
+  {
+    "id": 2,
+    "name": "Cappuccino",
+    "description": "Creamy espresso topped with steamed milk foam.",
+    "votes": 22
+  },
+  {
+    "id": 3,
+    "name": "Cafe Latte",
+    "description": "Smooth espresso blended with warm, silky milk.",
+    "votes": 9
+  },
+  {
+    "id": 4,
+    "name": "Mocha",
+    "description": "A delicious combination of coffee and chocolate.",
+    "votes": 16
+  },
+  {
+    "id": 5,
+    "name": "Cold Brew",
+    "description": "Refreshing cold coffee brewed slowly for a smooth taste.",
+    "votes": 7
+  },
+  {
+    "id": 6,
+    "name": "Americano",
+    "description": "Simple espresso combined with hot water.",
+    "votes": 11
+  }
+]
